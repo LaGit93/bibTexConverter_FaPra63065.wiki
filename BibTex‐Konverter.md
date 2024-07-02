@@ -1,14 +1,21 @@
-# BibTexConverter
+## Kontext des Projekts und Kurzbeschreibung
+Im Rahmen des Fachpraktikums Sprachtechnologie (Masterstudiengang Data Science) an der Fernuni Hagen wurde der sog. BibTex-Konverter entwickelt.
 
 ---
 
-## Kurzbeschreibung
-Der BibTexConverter dient zur Übersetzung von Literaturverzeichnis-Einträgen in BibTex-Einträge, die in Folge für die Erstellung von Literaturverzeichnissen in eigenene Dokumenten verwendet werden können. Dem BibTexConverter können die zu konvertierenden Einträge über das Clipboard sowohl in Textform, als auch in Bildform (z.B. Ausschnitt aus einem Screenshot) als Eingabe zur Verfügung gestellt werden. 
+## Hintergrund und Idee
+Bei der Verwendung von Biblatex zur Verwaltung von Literaturangaben und der automatischen Generierung eines Literaturverzeichnisses muss BibTex-Code zu den verwendeten Referenzen im Vorfeld gesammelt werden. Diese Aufgabe erfordert ggf. einen hohen manuellen Aufwand. Unter anderem muss
 
+- fertiger BibTex-Code recherchiert werden oder
+- geeigneter BibTex-Code manuell geschrieben werden, falls ein qualitativ passender BibTeX-Eintrag nicht in angemessener Zeit gefunden werden kann.
+
+Der BibTex-Konverter dient zur Übersetzung von Literaturverzeichnis-Einträgen unterschiedlicher Stile (wie sie als Strings in Literaturverzeichnissen aufgelistet sind) in BibTex-Einträge, die in Folge für die Erstellung von Literaturverzeichnissen in eigenen Dokumenten verwendet werden können (z. B. mithilfe des zum Konverter inversen Prozesses via Biblatex). Dem BibTex-Konverter können die zu konvertierenden Einträge über das Clipboard sowohl in Textform, als auch in Bildform (z.B. Ausschnitt aus einem Screenshot) als Eingabe zur Verfügung gestellt werden. 
 
 ---
 
 ## Lösungsbeschreibung
+(Details zur Umsetzung: Lösungsskizze, interessante Designentscheidungen)
+
 Der Konverter muss dabei die Informationen aus Literaturverzeichniseinträgen in einzelne Bestandteile zerlegen und den Attributen der BibTex-Struktur zuordnen können. Dazu sollte er möglichst viele der verwendeten Formate und Formatvarianten erkennen können. Im Fall von als Bildaten angegebenen Literaturverzeichnis-Komponenten ist die Erkennung des Textes in Images (OCR) zur Vorverarbeitung, um sie dann entsprechend weiter verarbeiten zu können. Der grobe Ablauf der Logik ist damit:
 
 1. Texterkennung (OCR) - falls Bilddaten verwendet werden
