@@ -59,6 +59,7 @@ Zur Erzeugung von LEs in den übrigen Stilen wurden die Methoden aus der eben ge
 - ACM: https://www.acm.org/publications/authors/reference-formatting, https://www.utica.edu/academic/library/acmstyle.pdf 
 
 Zu jedem Literaturstil wurden je 700 Trainings- und 300 Testdatensätze erzeugt. Diese sind jeweils in den Ordnern "Trainingsdaten" bzw. "Testdaten" zu finden. Hierbei ist für jeden Stil eine eigene csv-Datei angelegt mit den Spalten: Referenzstring|Style|Literaturtyp|BibTeX.
+
 Die umgeschriebenen Pybtex-Bibliotheken sowie die Trainings- und Testdaten erzeugenden Skripte sind unter _Sourcen > Pybtex_ zu finden.
 
 
