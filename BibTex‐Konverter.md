@@ -33,9 +33,19 @@ Als Quelle für BC für die Typen article, inproceedings, proceedings und incoll
 - https://aclanthology.org/
 
 Für die Typen book und phdthesis wurden synthetische Beispiele erzeugt.
+
 ___**(@ Constantin: Wie genau hast du das gemacht? **___
 ___**+ Verweis auf den entsprechenden Code)**___
 
+Nach der Sammlung bzw. Erzeugung von je 1000 Beispielen pro Eintragstyp wurde jeder BibTeX-Eintrag in LEs gemäß der folgenden Stile konvertiert:
+- Plain
+- APA
+- MLA
+- Harvard
+- IEEE
+- ACM
+
+Dafür wurde die
 
 
 
@@ -62,21 +72,3 @@ Für die Extraktion der BibTex-Attribute sind mehrere Lösungsansätze denkbar, 
 
 ### Nachbereitung und Überführung des Ergebnisses in das BibTex-Format
 Ggf. müssen die extrahierten Daten noch normiert bzw. nachbereitet werden und in das BibTex-Fromat überführt werden, wenn das verwendete Modell die erforderlichen Schritte nicht selbst abdeckt. Zu möglichen Normierungen bzw. Nachbereitungen zählen Beispielsweise die Vervollständigung von Konverenznamen und ggf. die Schreibweise bei mehreren Autoren (teilweise wird und, and oder & verwendet, um mehrere Autoren anzugeben). 
-
----
-
-## Quellen für Testdaten
-https://aclanthology.org/
-https://writemd.rz.tuhh.de/jkQeRnMWQ8a2sJFD4crhhg?both
-https://www.infobooks.org/free-pdf-books/computers/machine-learning/?utm_content=cmp-true
-
----
-
-## Sonstiges
-Link zur Modulseite:
-https://moodle.fernuni-hagen.de/course/index.php?categoryid=4
-Direktlink:
-https://moodle.fernuni-hagen.de/course/view.php?id=1461
-
-Link zum Zoom Raum:
-https://fernuni-hagen.zoom.us/j/68338461344?pwd=UTZJZXRsV29SYnVzSUt6aFV2WDBwQT09
