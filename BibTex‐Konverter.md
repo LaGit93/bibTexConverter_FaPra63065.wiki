@@ -62,27 +62,13 @@ Zu jedem Literaturstil wurden je 700 Trainings- und 300 Testdatensätze erzeugt.
 Die umgeschriebenen Pybtex-Bibliotheken sowie die Trainings- und Testdaten erzeugenden Skripte sind unter _Sourcen > Pybtex_ zu finden.
 
 
+### Modell
 
-Der Konverter muss dabei die Informationen aus Literaturverzeichniseinträgen in einzelne Bestandteile zerlegen und den Attributen der BibTex-Struktur zuordnen können. Dazu sollte er möglichst viele der verwendeten Formate und Formatvarianten erkennen können. Im Fall von als Bildaten angegebenen Literaturverzeichnis-Komponenten ist die Erkennung des Textes in Images (OCR) zur Vorverarbeitung, um sie dann entsprechend weiter verarbeiten zu können. Der grobe Ablauf der Logik ist damit:
+_(@Lars: Hier kannst du deine Überlegungen und Entscheidungen bzgl. des Modells einfügen)_
 
-1. Texterkennung (OCR) - falls Bilddaten verwendet werden
-2. Erkennung der Art des Eintrages (Buch, Artikel, Webseite, ...)
-3. Extraktion der BibTex-Attribute aus dem Text des Literaturverzeichnis-Eintrags
-4. Nachbereitung und Überführung des Ergebnisses in das BibTex-Format
+### Benutzeroberfläche
+_(@Constantin: Hier kannst du alles bzgl. Benutzeroberfläche einfügen)_
 
-Die Schritte (insbesondere Schritt 2-4) können dabei je nach gewählter Lösung zusammengefasst werden. Es ist auch denkbar, dass sich im Laufe des Projektes zeigt, dass es besser ist, die Schritte 2 und 3 zu vertauschen.
 
-### Texterkennung (OCR)
-Für die Texterkennung kann ggf. auf bestehende OCR-Frameworks, wie Tesseract zurückgegriffen werden.
-
-### Erkennung der Art des Eintrages
-Es handelt sich dabei um eine Klassifikationsaufgabe. Die Erkennung der Art des Eintrages ist erforderlich, da sie für die Erstellung des BibTex-Eintrages erforderlich ist. 
-
-### Extraktion der BibTex-Attribute
-Für die Extraktion der BibTex-Attribute sind mehrere Lösungsansätze denkbar, die abgewogen werden sollten.
-* Extraktion mittels Prompt-Engineering über ChatGPT
-* Extraktion mittels eines vortrainierten LLMs mit ggf. weiterer Verfeinerung durch Nachtraining
-* Lösung, die Textpassagen klassifiziert (z.B. auf Token-Ebene), wobei die Klassen den Attributen des BibTex-Formates entsprechen
-
-### Nachbereitung und Überführung des Ergebnisses in das BibTex-Format
-Ggf. müssen die extrahierten Daten noch normiert bzw. nachbereitet werden und in das BibTex-Fromat überführt werden, wenn das verwendete Modell die erforderlichen Schritte nicht selbst abdeckt. Zu möglichen Normierungen bzw. Nachbereitungen zählen Beispielsweise die Vervollständigung von Konverenznamen und ggf. die Schreibweise bei mehreren Autoren (teilweise wird und, and oder & verwendet, um mehrere Autoren anzugeben). 
+### Evaluation
+_(@David: Evaluationsmetriken, Ergebnisse)_
