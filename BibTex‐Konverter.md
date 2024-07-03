@@ -16,6 +16,29 @@ Der BibTex-Konverter dient zur Übersetzung von Literaturverzeichnis-Einträgen 
 ## Lösungsbeschreibung
 (Details zur Umsetzung: Lösungsskizze, interessante Designentscheidungen)
 
+### Datenquellen, Trainings- und Testdaten
+Für das Training eines Machine-Learning-Modells und dessen Evaluierung wurde zunächst Datensätze aus Trainings- und Testdaten erzeugt. Für die Erzeugung einer großen Menge and Paaren von BibTeX-Code (im Folgenden abgekürzt als BC) und zugehörigem Literaturverzeichniseintrag (LE) gibt es prinzipiell unterschiedliche Herangehensweisen. Auf Homepages von z. B. Verlagen, Journals oder Literatursuchmaschinen (z. B. Google Scholar) kann für viele Publikationen fertig formatierter BC (unterschiedlicher Qualität) gefunden werden. Ein passender LE zu einer bestimmten Publikation findet sich u. a. im Literaturverzeichnis aller Dokumente, die diese Publikation referenzieren. Daher war eine erste Idee, BC per Webscrapping oder API von Webseiten zu laden und die zugehörigen LEs durch Verfolgung der Links zu denjenigen Dokumenten, die auf eine Publikation referenzieren, zu erhalten. Dabei müssten PDF-Dateien automatisch geladen und durchsucht werden. Aufgrund von Bedenken bzgl. der Umsetzbarkeit wurde dieser Ansatz jedoch verworfen. Stattdessen wurde online BC gesammelt und dieser wurde mithilfe der Pythonbibliothek Pybtex in analoger Arbeitsweise von Biblatex zu LEs in unterschiedlichen Stilen konvertiert. 
+Im Rahmen des Projekts wurden folgende Eintragstypen aus BibTeX ausgewählt:
+- article
+- book
+- incollection
+- inproceedings
+- proceedings
+- phdthesis
+
+Eine Beschreibung der einzelnen Eintragstypen findet man hier: https://bibtex.eu/de/types/
+
+Als Quelle für BC für die Typen article, inproceedings, proceedings und incollection dienten diese Bibliotheken:
+- http://iesl.cs.umass.edu/downloads/bibtex/
+- https://aclanthology.org/
+
+Für die Typen book und phdthesis wurden synthetische Beispiele erzeugt.
+___**(@ Constantin: Wie genau hast du das gemacht? **___
+___**+ Verweis auf den entsprechenden Code)**___
+
+
+
+
 Der Konverter muss dabei die Informationen aus Literaturverzeichniseinträgen in einzelne Bestandteile zerlegen und den Attributen der BibTex-Struktur zuordnen können. Dazu sollte er möglichst viele der verwendeten Formate und Formatvarianten erkennen können. Im Fall von als Bildaten angegebenen Literaturverzeichnis-Komponenten ist die Erkennung des Textes in Images (OCR) zur Vorverarbeitung, um sie dann entsprechend weiter verarbeiten zu können. Der grobe Ablauf der Logik ist damit:
 
 1. Texterkennung (OCR) - falls Bilddaten verwendet werden
