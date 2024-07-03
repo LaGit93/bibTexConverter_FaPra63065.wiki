@@ -27,6 +27,8 @@ Im Rahmen des Projekts wurden folgende Eintragstypen aus BibTeX ausgewählt:
 - phdthesis
 
 Eine Beschreibung der einzelnen Eintragstypen findet man hier: https://bibtex.eu/de/types/
+Verpflichtende und optionale Attribute pro Eintragstyp kann man auch dieser Übersicht entnehmen:
+![](https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Trainingsdaten/OptionaleVerpflichtendeAttribute.jpg)
 
 Als Quelle für BC für die Typen article, inproceedings, proceedings und incollection dienten diese Bibliotheken:
 - http://iesl.cs.umass.edu/downloads/bibtex/
@@ -34,8 +36,8 @@ Als Quelle für BC für die Typen article, inproceedings, proceedings und incoll
 
 Für die Typen book und phdthesis wurden synthetische Beispiele erzeugt.
 
-___**(@ Constantin: Wie genau hast du das gemacht? **___
-___**+ Verweis auf den entsprechenden Code)**___
+**(@ Constantin: Wie genau hast du das gemacht?**
+**+ Verweis auf den entsprechenden Code)**
 
 Nach der Sammlung bzw. Erzeugung von je 1000 Beispielen pro Eintragstyp wurde jeder BibTeX-Eintrag in LEs gemäß der folgenden Stile konvertiert:
 - Plain
@@ -45,7 +47,11 @@ Nach der Sammlung bzw. Erzeugung von je 1000 Beispielen pro Eintragstyp wurde je
 - IEEE
 - ACM
 
-Dafür wurde die
+Dafür wurde die Pythonbibliothek Pybtex in der Version 0.24.0 verwendet. Mit dieser Bibliothek konnten zunächst nur LEs im Plain-Stil erzeugt werden. Für die Konvertierung in den APA-Stil wurde dieser frei verfügbare Code verwendet (mit kleineren Anpassungen und Vereinfachungen): https://github.com/naeka/pybtex-apa-style/blob/master/formatting/apa.py
+
+Zur Erzeugung von LEs in den übrigen Stilen wurden die Methoden aus der eben genannten Pythonbibliothek gemäß der Vorgaben des jeweiligen Stils überschrieben. Anzumerken ist an dieser Stelle, dass die unterschiedlichen Literaturstile meist eher als Richtlinien denn als festes Regelwerk vorgegeben sind. Im Folgenden sind pro Stil diejenigen Webseiten aufgeführt, die maßgeblich zur Definition der Regeln für einen bestimmten Stil im Rahmen dieses Projekts beigetragen haben:
+- Plain (Orientierung an der Umsetzung mit Biblatex)
+- APA: 
 
 
 
