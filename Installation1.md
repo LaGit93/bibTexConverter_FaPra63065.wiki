@@ -1,1 +1,5 @@
-Welcome to the bibTexConverter_FaPra63065 wiki!
+## 1. Clonen des Repositories
+
+## 2. Installation von Conda
+
+## 3. Virtuelle Entwicklungsumgebung 
