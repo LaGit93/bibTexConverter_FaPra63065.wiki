@@ -12,6 +12,9 @@ Bei der Verwendung von Biblatex zur Verwaltung von Literaturangaben und der auto
 Der BibTex-Konverter dient zur Übersetzung von Literaturverzeichnis-Einträgen unterschiedlicher Stile (wie sie als Strings in Literaturverzeichnissen aufgelistet sind) in BibTex-Einträge, die in Folge für die Erstellung von Literaturverzeichnissen in eigenen Dokumenten verwendet werden können (z. B. mithilfe des zum Konverter inversen Prozesses via Biblatex). Dem BibTex-Konverter können die zu konvertierenden Einträge über das Clipboard sowohl in Textform, als auch in Bildform (z.B. Ausschnitt aus einem Screenshot) als Eingabe zur Verfügung gestellt werden. 
 
 ---
+## Hinweise zur Installation
+
+Eine detaillierte Anleitung zur Installation des BibTex-Konverters befindet sich in der [README.md-Datei](https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/README.md) Datei dieses Repositories 
 
 ## Lösungsbeschreibung
 
