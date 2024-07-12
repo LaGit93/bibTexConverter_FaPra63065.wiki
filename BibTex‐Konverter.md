@@ -14,7 +14,7 @@ Der BibTex-Konverter dient zur Übersetzung von Literaturverzeichnis-Einträgen 
 ---
 ## Hinweise zur Installation
 
-Eine detaillierte Anleitung zur Installation des BibTex-Konverters befindet sich in der [README.md-Datei](https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/README.md) Datei dieses Repositories 
+Eine detaillierte Anleitung zur Installation des BibTex-Konverters befindet sich in der [README.md](https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/README.md) Datei dieses Repositories. 
 
 ## Lösungsbeschreibung
 
