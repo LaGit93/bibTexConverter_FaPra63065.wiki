@@ -71,7 +71,7 @@ Die umgeschriebenen Pybtex-Bibliotheken sowie die Trainings- und Testdaten erzeu
 
 ### Modell
 
-_(@Lars: Hier kannst du deine Überlegungen und Entscheidungen bzgl. des Modells einfügen)_
+_(@Lars: [Hier] kannst du deine Überlegungen und Entscheidungen bzgl. des Modells einfügen)_
 
 ### Benutzeroberfläche
 _(@Constantin: Hier kannst du alles bzgl. Benutzeroberfläche einfügen)_
@@ -82,4 +82,4 @@ _(@David: Evaluationsmetriken, Ergebnisse)_
 
 ***
 
-  *[Constantin] : Test
+*[Hier] : Test
