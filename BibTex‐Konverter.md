@@ -1,8 +1,6 @@
 ## Kontext des Projekts und Kurzbeschreibung
 Im Rahmen des Fachpraktikums Sprachtechnologie (Masterstudiengang Data Science) an der Fernuni Hagen wurde der sog. BibTex-Konverter entwickelt.
 
-### Abbreviation
-*[BC]: BibTex-Code
 ---
 
 ## Hintergrund und Idee
@@ -66,6 +64,8 @@ Zur Erzeugung von LEs in den übrigen Stilen wurden die Methoden aus der eben ge
 
 Zu jedem Literaturstil wurden je 700 Trainings- und 300 Testdatensätze erzeugt. Diese sind jeweils in den Ordnern "Trainingsdaten" bzw. "Testdaten" zu finden. Hierbei ist für jeden Stil eine eigene csv-Datei angelegt mit den Spalten: Referenzstring|Style|Literaturtyp|BibTeX.
 
+***
+
 Die umgeschriebenen Pybtex-Bibliotheken sowie die Trainings- und Testdaten erzeugenden Skripte sind unter _Sourcen > Pybtex_ zu finden.
 
 
@@ -79,3 +79,7 @@ _(@Constantin: Hier kannst du alles bzgl. Benutzeroberfläche einfügen)_
 
 ### Evaluation
 _(@David: Evaluationsmetriken, Ergebnisse)_
+
+***
+
+*[Constantin]: Test
