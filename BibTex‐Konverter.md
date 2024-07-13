@@ -1,6 +1,7 @@
 ## Kontext des Projekts und Kurzbeschreibung
 Im Rahmen des Fachpraktikums Sprachtechnologie (Masterstudiengang Data Science) an der Fernuni Hagen wurde der sog. BibTex-Konverter entwickelt.
 
+*[BC]: BibTex-Code
 ---
 
 ## Hintergrund und Idee
