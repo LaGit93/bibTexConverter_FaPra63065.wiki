@@ -67,7 +67,7 @@ Zu jedem Literaturstil wurden je 700 Trainings- und 300 Testdatensätze erzeugt.
 ***
 
 Die umgeschriebenen Pybtex-Bibliotheken sowie die Trainings- und Testdaten erzeugenden Skripte sind unter _Sourcen > Pybtex_ zu finden.
-[Hier]
+
 
 ### Modell
 
@@ -82,4 +82,3 @@ _(@David: Evaluationsmetriken, Ergebnisse)_
 
 ***
 
-*[Hier]: Test
