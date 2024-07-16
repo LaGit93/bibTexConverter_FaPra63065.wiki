@@ -81,8 +81,23 @@ Die umgeschriebenen Pybtex-Bibliotheken sowie die Trainings- und Testdaten erzeu
 _(@Lars: Hier kannst du deine Überlegungen und Entscheidungen bzgl. des Modells einfügen)_
 
 ### Benutzeroberfläche
-_(@Constantin: Hier kannst du alles bzgl. Benutzeroberfläche einfügen)_
-Die Benutzeroberfläche basiert auf dem Framework [Flask](https://flask.palletsprojects.com/en/3.0.x/) Steht hier was?
+Die Benutzeroberfläche basiert auf dem Web-Framework [Flask](https://flask.palletsprojects.com/en/3.0.x/), welches speziell für Python entwickelt wurde. Es eignet sich insbesondere für kleinere Anwendungen und Prototypen. 
+Für die Nutzung des BibTex-Konverters werden 4 Dateien benötigt:
+1. **main.py**: Schnittstelle zwischen Python und HTML. Wird für die Nutzung einmalig gestartet
+2. **result.html**: HTML-Seite, die durch Interaktion mit verschiedenen Button neu gerendert wird
+3. **ocr_clipboard.py**: beinhaltet Funktionen, die für die Texterkennung innerhalb eines Screenshots benötigt werden
+4. **BibTecxMagic.py**: beinhaltet Funktionen, die für die Umwandlung in BC benötigt werden
+
+Nachdem das **main.py** ausgeführt wurde, muss in einem neuen Browserfenster die URL http://127.0.0.1:5000 aufgerufen werden. Dies ist die Startseite des Flask-Servers:
+
+Screenshot
+
+Die Bedienung des BibTex-Konvertes wurde durch das Nutzen von Tooltips an den Buttons einerseits und durch default-Texte in den Fenstern  andererseits selbsterklärend beschrieben. Das Tool ist den Funktionen folgend in drei Bereiche geteilt:
+1. Im oberen Fenster werden Referenzen in Textform über die Zwischenablage eingefügt. Darüberhinaus ist es möglich, Referenzen über einen Screenshot aus der Zwischenablage einzufügen. Um Sonderzeichen besser erkennen zu können, kann über das Dropdown-Menü eine Sprache ausgewählt, in der die zu erkennenden Sonderzeichen vorkommen (default ist Englisch). Durch den Button 'OCR Read' wird der Inhalt der Zwischenablage als Text im oberen Fenster dargestellt. Die Texterkennung ist weitestgehend zuverlässig, offensichtliche Fehler können nach dem Import noch händisch korrigiert werden. Werden mehrere Referenzen eingefügt, ist darauf zu achten, dass immer eine Leerzeile als Trennung vorhanden sein muss. Eventuelle Aufzählungszeichen, die nicht automatisch entfernt worden sind, müssen händisch gelöscht werden. 
+2. Der Button 'Convert' konvertiert den Inhalt des oberen Fensters in BC. Dabei werden automatisch der passenste Referrenztyp gewählt und die einzelnen Attribute ausgelesen. Aus dem Nachnamen des ersten Autors und dem Jahr der Veröffentlichung wird ein key erzeugt. Das Ergebnis der Konvertierung wird im unteren Fenster dargestellt. Sollten einige Felder nicht korrekt erkannt worden sein, ist es hier möglich, händische Änderungen durchzuführen. 
+3. Über den Button 'Download txt-file' wird der Inhalt des zweiten Textfeldes in eine txt-Datei geschrieben und in den Standard-Dowload-Ordner des Webbrowser heruntergeladen. Der default Dateiname ist 'BibTexConvert.txt' und kann über das Eingabefeld geändert werden (ohne Dateiendung). 
+
+Die Textdatei kann anschließend in ein Literaturverwaltungsprogramm (Citavi, Zotero, Jabref, Endnote, etc. ) eingebunden werden. Alternativ kann der Inhalt der txt-Datei direkt in die bib-Datei eines Latex-Dokuments übertragen werden.
 
 ### Evaluation
 _(@David: Evaluationsmetriken, Ergebnisse)_
