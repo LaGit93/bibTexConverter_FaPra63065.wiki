@@ -90,7 +90,7 @@ Für die Nutzung des BibTex-Konverters werden 4 Dateien benötigt:
 
 Nachdem das **main.py** ausgeführt wurde, muss in einem neuen Browserfenster die URL http://127.0.0.1:5000 aufgerufen werden. Dies ist die Startseite des Flask-Servers:
 
-![](https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/WebApp.jpeg | width="50")
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/WebApp.jpeg" width="100"/>
 
 Die Bedienung des BibTex-Konvertes wurde durch das Nutzen von Tooltips an den Buttons einerseits und durch default-Texte in den Fenstern  andererseits selbsterklärend beschrieben. Das Tool ist den Funktionen folgend in drei Bereiche geteilt:
 1. Im oberen Fenster werden Referenzen in Textform über die Zwischenablage eingefügt. Darüberhinaus ist es möglich, Referenzen über einen Screenshot aus der Zwischenablage einzufügen. Um Sonderzeichen besser erkennen zu können, kann über das Dropdown-Menü eine Sprache ausgewählt, in der die zu erkennenden Sonderzeichen vorkommen (default ist Englisch). Durch den Button 'OCR Read' wird der Inhalt der Zwischenablage als Text im oberen Fenster dargestellt. Die Texterkennung ist weitestgehend zuverlässig, offensichtliche Fehler können nach dem Import noch händisch korrigiert werden. Werden mehrere Referenzen eingefügt, ist darauf zu achten, dass immer eine Leerzeile als Trennung vorhanden sein muss. Eventuelle Aufzählungszeichen, die nicht automatisch entfernt worden sind, müssen händisch gelöscht werden. 
