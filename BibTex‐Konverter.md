@@ -82,7 +82,7 @@ _(@Lars: Hier kannst du deine Überlegungen und Entscheidungen bzgl. des Modells
 
 ### Benutzeroberfläche
 _(@Constantin: Hier kannst du alles bzgl. Benutzeroberfläche einfügen)_
-Die Benutzeroberfläche basiert auf dem Framework [Flask](https://flask.palletsprojects.com/en/3.0.x/)
+Die Benutzeroberfläche basiert auf dem Framework [Flask](https://flask.palletsprojects.com/en/3.0.x/) Steht hier was?
 
 ### Evaluation
 _(@David: Evaluationsmetriken, Ergebnisse)_
