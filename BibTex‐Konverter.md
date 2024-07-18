@@ -1,6 +1,6 @@
 ## Kontext des Projekts und Kurzbeschreibung
 Im Rahmen des Fachpraktikums Sprachtechnologie (Masterstudiengang Data Science) an der Fernuni Hagen wurde der sog. BibTex-Konverter entwickelt.
-
+<iframe src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/sourcen/archive/bokeh1.html" width="600" height="400"></iframe>
 ---
 
 ## Hintergrund und Idee
