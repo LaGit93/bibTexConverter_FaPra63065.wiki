@@ -94,6 +94,9 @@ Nachdem das **main.py** ausgeführt wurde, muss in einem neuen Browserfenster di
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/WebApp.jpeg" width="400"/>
 </p>
 
+!!! OCR-Erkennung !!!
+
+
 
 ### Evaluation
 _(@David: Evaluationsmetriken, Ergebnisse)_
