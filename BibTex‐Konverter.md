@@ -31,7 +31,7 @@ Im Rahmen des Projekts wurden folgende Eintragstypen aus BibTeX ausgewählt:
 Eine Beschreibung der einzelnen Eintragstypen findet man hier: https://bibtex.eu/de/types/
 
 Verpflichtende und optionale Attribute pro Eintragstyp kann man auch dieser Übersicht entnehmen:
-![](https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Trainingsdaten/OptionaleVerpflichtendeAttribute.jpg)
+![](https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Trainingsdaten/Bilder/OptionaleVerpflichtendeAttribute.jpg)
 
 Als Quelle für BC für die Typen article, inproceedings, proceedings und incollection dienten diese Bibliotheken:
 - http://iesl.cs.umass.edu/downloads/bibtex/
@@ -81,8 +81,8 @@ _(@Lars: Hier kannst du deine Überlegungen und Entscheidungen bzgl. des Modells
 ### Benutzeroberfläche
 Die Benutzeroberfläche basiert auf dem Web-Framework [Flask](https://flask.palletsprojects.com/en/3.0.x/), welches speziell für Python entwickelt wurde. Es eignet sich insbesondere für kleinere Anwendungen und Prototypen. 
 Für die Nutzung des BibTex-Konverters werden 4 Dateien benötigt:
-1. **main.py**: Schnittstelle zwischen Python und HTML. Wird für die Nutzung einmalig gestartet
-2. **result.html**: HTML-Seite, die durch Interaktion mit verschiedenen Button neu gerendert wird
+1. **main.py**: Schnittstelle zwischen Python und HTML; wird für die Nutzung einmalig gestartet
+2. **result.html**: HTML-Seite, die durch Interaktion mit verschiedenen Buttons neu gerendert wird
 3. **ocr_clipboard.py**: beinhaltet Funktionen, die für die Texterkennung innerhalb eines Screenshots benötigt werden
 4. **BibTexMagic.py**: beinhaltet Funktionen, die für die Umwandlung in BC benötigt werden
 
