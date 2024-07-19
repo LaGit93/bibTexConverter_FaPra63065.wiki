@@ -102,10 +102,8 @@ Nachdem das **main.py** ausgeführt wurde, muss in einem neuen Browserfenster di
 ### Evaluation
 Für die Evaluation des Modells wurde dieses auf eine Auswahl der erzeugten Testdaten angewendet. Da die Testdaten den ursprünglichen BC enthalten konnte dieser attributweise mit dem BC vergleichen, der vom Modell ausgegeben wurde. Das folgende Schema stellt den Prozess dar:
 ![](https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/evaluation.PNG)
-Für jede Kombination der 6 ausgewählten Literaturtypen und der 6 ausgewählten Zitierstile wurde das Modell 100 mal erprobt. Die insgesamt 3600 Beispiele wurden mithilfe des Notebooks **Evaluation_Parser.ipynb** geparst (Systemvoraussetzungen des Computers: Intel(R) Core(TM) i7-8705G CPU @ 3.10GHz (4 Cores), 16 GB RAM, Win 10 (64 bit)).
-
-
-
-
-***
+Für jede Kombination der 6 ausgewählten Eintragstypen und der 6 ausgewählten Zitierstile wurde das Modell 100 mal erprobt. Die insgesamt 3600 Beispiele wurden mithilfe des Notebooks **Evaluation_Parser.ipynb** geparst (Systemvoraussetzungen des Computers: Intel(R) Core(TM) i7-8705G CPU @ 3.10GHz (4 Cores), 16 GB RAM, Win 10 (64 bit)).
+Die Laufzeiten pro Beispiel in Abhängigkeit vom Eintragstyp und Zitierstil sind in der folgenden Heatmap aufgeführt:
+![](https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten.png)
+Das Modell benötigt bei den vorliegenden Systemvoraussetzungen also etwa 7 Sekunden pro Beispiel. Auffallend ist, dass die Lauftzeit beim Eintragstyp "inproceedings" signifikant länger ist. Insgesamt ist die relativ lange Laufzeit auf die Verwendung von mehreren binären Klassifikatoren zurückzuführen (pro Eintragstyp einer). Die Anwendung eines einzigen multinomialen Klassifikators könnte die Laufzeit (deutlich) reduzieren.
 
