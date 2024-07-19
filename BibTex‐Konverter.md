@@ -46,11 +46,11 @@ Weitere Sammlungen verschiedener Referenztypen wurden folgenden Quellen entnomme
 Als weitere Quelle für die genannten Typen käme z. B. auch noch die Webseite https://www.semanticscholar.org/ in Frage, die sogar eine API anbietet, über die BC geladen werden kann. Allerdings wurde diese Möglichkeit nach einiger Recherche verworfen, da der dort angebotene BC nicht von ausreichender Qualität war (beispielsweise fehlte bei den inproceedings-Einträgen dort stets das Pflichtattribut "booktitle").
 
 Für die Typen book und phdthesis wurden synthetische Beispiele erzeugt, da keine umfangreichen Sammlungen an BC für diese Referenztypen ermittelt werden konnten. Hierfür wurde folgendes Vorgehen genutzt:
-1. Es wurden datasets für [Dissertationen](https://github.com/tugraz-isds/datasets/blob/master/dblp_publications/theses.csv) und [Bücher](https://www.kaggle.com/datasets/saurabhbagchi/books-dataset) ermittelt werden, die jedoch nicht alle Pflichtattribute und optionale Attribute der Referenztypen phdthesis und book aufweisen.
+1. Es wurden datasets für [Dissertationen](https://github.com/tugraz-isds/datasets/blob/master/dblp_publications/theses.csv) und [Bücher](https://www.kaggle.com/datasets/saurabhbagchi/books-dataset) ermittelt, die jedoch nicht alle Pflichtattribute und optionalen Attribute der Referenztypen phdthesis und book aufweisen.
 2. Fehlende Attribute wurden durch einen [Testdatengenerator](https://www.mockaroo.com/) bzw. durch die Zufallsfunktionen von Excel erzeugt. 
-3. Die Konvertierung der csv-Dateien in BC konnte durch die Nutzung der Literaturverwaltungssoftware [Citavi](https://www.citavi.com/de) realisiert werden, die eine Import- und Kovertierungsfunktion von csv-Dateien in BC erlaubt. Citavi kann mit einer Studentenlizenz über die Fernuni-Hagen bezogen werden.  
+3. Die Konvertierung der csv-Dateien in BC konnte durch die Nutzung der Literaturverwaltungssoftware [Citavi](https://www.citavi.com/de) realisiert werden, die eine Import- und Konvertierungsfunktion von csv-Dateien in BC erlaubt. Citavi kann mit einer Studentenlizenz über die Fernuni Hagen bezogen werden.  
 
----
+
 Nach der Sammlung bzw. Erzeugung von je 1000 Beispielen pro Eintragstyp wurde jeder BibTeX-Eintrag in LEs gemäß der folgenden Stile konvertiert:
 - Plain
 - APA
