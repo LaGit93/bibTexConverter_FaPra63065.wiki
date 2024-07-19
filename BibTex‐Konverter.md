@@ -31,7 +31,7 @@ Im Rahmen des Projekts wurden folgende Eintragstypen aus BibTeX ausgewählt:
 Eine Beschreibung der einzelnen Eintragstypen findet man hier: https://bibtex.eu/de/types/
 
 Verpflichtende und optionale Attribute pro Eintragstyp kann man auch dieser Übersicht entnehmen:
-![](https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Trainingsdaten/Bilder/OptionaleVerpflichtendeAttribute.jpg)
+![](https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Trainingsdaten/OptionaleVerpflichtendeAttribute.jpg)
 
 Als Quelle für BC für die Typen article, inproceedings, proceedings und incollection dienten diese Bibliotheken:
 - http://iesl.cs.umass.edu/downloads/bibtex/
