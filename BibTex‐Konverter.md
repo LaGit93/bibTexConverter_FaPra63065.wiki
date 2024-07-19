@@ -59,6 +59,9 @@ Nach der Sammlung bzw. Erzeugung von je 1000 Beispielen pro Eintragstyp wurde je
 - IEEE
 - ACM
 
+Beispiel:
+![](https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Trainingsdaten/pybtex.png)
+
 Dafür wurde die Pythonbibliothek Pybtex in der Version 0.24.0 verwendet. Mit dieser Bibliothek konnten zunächst nur LEs im Plain-Stil erzeugt werden. Für die Konvertierung in den APA-Stil wurde dieser frei verfügbare Code verwendet (mit kleineren Anpassungen und Vereinfachungen): https://github.com/naeka/pybtex-apa-style/blob/master/formatting/apa.py
 
 Zur Erzeugung von LEs in den übrigen Stilen wurden die Methoden aus der eben genannten Pythonbibliothek gemäß der Vorgaben des jeweiligen Stils überschrieben. Anzumerken ist an dieser Stelle, dass die unterschiedlichen Literaturstile meist eher als Richtlinien denn als festes Regelwerk vorgegeben sind. Im Folgenden sind pro Stil diejenigen Webseiten aufgeführt, die maßgeblich zur Definition der Regeln für einen bestimmten Stil im Rahmen dieses Projekts beigetragen haben:
