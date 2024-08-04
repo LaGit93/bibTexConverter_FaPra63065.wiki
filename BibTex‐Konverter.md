@@ -129,9 +129,14 @@ Die folgende Grafik zeigt, wie oft (absolut) die jeweiligen Attribute bei allen 
 <p align="center">
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/fehlendeAttribute.PNG" width="800"/>
 </p>
+
 Häufige fehlende, d. h. nicht gefundene Attribute sind "pages", "month", "year", "editor", "publisher", "school". Viele dieser Fälle sind auf eine falsche Klassifikation zurückzuführen, d. h. würde der Klassifikator optimiert, so würden sich wahrscheinlich auch die Anzahlen der fehlenden Attribute reduzieren. Gerade beim Attribut "pages" müsste eine wichtige Anpassung gemacht werden, da die Seitenzahlen im Testdatenformat mit doppeltem Bindestrich angegeben waren (z. B. "47--72"), wohingegen der Parser nur einfache Bindestriche erkannte (also "47-72").
+
 Positiv hervorzuheben ist, dass gelegentlich Attribute besetzt werden, die im Eingabe-BC nicht berücksichtigt waren. Beispielsweise hat das folgende Beispiel eine Notiz am Ende des Strings, die eine URL enthält:
+
 Hurtic, M. 2012 (December). "A distributed execution engine supporting data-dependent control flow". Ph.D. thesis, University of Cambridge. Available at https://techcrunch.com/massa/id/nisl/venenatis/lacinia.aspx.
+
 Im Eingabe-BC war das Feld "url" nicht besetzt. Der Parser schneidet die URL erfreulicherweise aus der Notiz korrekt aus und platziert diese im Feld "url":
+
 url={https://techcrunch.com/massa/id/nisl/venenatis/lacinia.aspx}
 
