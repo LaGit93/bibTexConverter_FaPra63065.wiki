@@ -118,4 +118,15 @@ Alle folgenden Analyseergebnisse wurden mithilfe des Notebooks **Evaluation.ipyn
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_klassifikator.png" width="600"/>
 </p>
 
+Als häufige Fehlklassifikationen wurden festgestellt:
+- "phdthesis" statt "proceedings" (in diesem Fall fehlen dann meist die Attribute "editor" und "publisher", "publisher" dann in "school" abgelegt)
+- "inproceedings" statt "proceedings" 
+- "phdthesis" statt "incollection"
+- "incollection" statt "phdthesis" ("school" ist dann in "publisher")
+- "phdthesis" statt "article"
+
+Die folgende Grafik zeigt, wie oft (absolut) die jeweiligen Attribute nicht erkannt wurden.
+<p align="center">
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/fehlendeAttribute.PNG" width="600"/>
+</p>
 
