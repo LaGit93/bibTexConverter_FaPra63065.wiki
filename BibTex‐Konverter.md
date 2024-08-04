@@ -167,5 +167,38 @@ Schließlich wurden die Inhalte der Felder, die sowohl im Eingabe- als auch Ausg
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/book.png" width="800"/>
 </p>
 
+Zu den einzelnen Eintragstypen kann folgendes bemerkt werden:
+
+inproceedings: 
+
+- bei apa/harvard enthält „title“ häufig „year“ und „month“
+- „title“ fehlgeleitet zu „booktitle“
+- „total“ gering wegen relativ vieler fehlender Felder
+
+proceedings:
+
+- Editoren häufig als Autoren identifiziert wegen Falschklassifikation "phdthesis" statt "proceedings"
+- „title“ enthält häufig nur die Editoren-Endung „title={Eds}“
+- „total“ gering wegen relativ vieler fehlender Felder
+
+article:
+
+- Im Großen und Ganzen gut, da „editor“ und „publisher“ eher weniger relevant sind für article!
+
+phdthesis:
+
+- „title“ nur bei einigen Stilen weniger genau, da manchmal andere Attribute wie „type“ oder „school“ mit hineingemischt sind
+
+incollection:
+
+- „series“ erwartungsgemäß schwierig zu finden, da verwechselbar mit „title“ und „booktitle“
+
+book: 
+
+- „series“ erwartungsgemäß schwierig zu finden
+- „edition“ i. d. Regel okay, aber nur 1/3 Trefferquote wegen fehlenden Suffixen, z. B. edition={5} im Ausgabe-BC statt edition={5th} im Eingabe-BC
+
+
+
 
 
