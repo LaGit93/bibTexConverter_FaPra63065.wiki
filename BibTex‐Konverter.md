@@ -114,6 +114,7 @@ Die Laufzeiten pro Beispiel in Abhängigkeit vom Eintragstyp und Zitierstil sind
 Das Modell benötigt bei den vorliegenden Systemvoraussetzungen also etwa 7 Sekunden pro Beispiel. Auffallend ist, dass die Lauftzeit beim Eintragstyp "inproceedings" signifikant länger ist. Insgesamt ist die relativ lange Laufzeit auf die Verwendung von mehreren binären Klassifikatoren zurückzuführen (pro Eintragstyp einer), die als Ensemble eine Gesamtentscheidung treffen. Die Anwendung eines einzigen multinomialen Klassifikators könnte die Laufzeit (deutlich) reduzieren.
 
 Alle folgenden Analyseergebnisse wurden mithilfe des Notebooks **Evaluation.ipynb** gewonnen. Die nächste Heatmap zeigt die Genauigkeit des Klassifikatorensembles. Der Wert im Zentrum der Zelle gibt den Prozentsatz der korrekt klassifzierten Beispiele an, wohingegen der geklammerte Werte unterhalb des Prozentsatzes die Summe der Anzahl der im Vergleich zum Eingabe-BC fehlenden Attribute und der Anzahl der im Ausgabe-BC zusätzlich gesetzten Attribute wiedergibt.
+
 <p align="center">
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_klassifikator.png" width="600"/>
 </p>
@@ -139,4 +140,32 @@ Hurtic, M. 2012 (December). "A distributed execution engine supporting data-depe
 Im Eingabe-BC war das Feld "url" nicht besetzt. Der Parser schneidet die URL erfreulicherweise aus der Notiz korrekt aus und platziert diese im Feld "url":
 
 url={https://techcrunch.com/massa/id/nisl/venenatis/lacinia.aspx}
+
+Schließlich wurden die Inhalte der Felder, die sowohl im Eingabe- als auch Ausgabe-BC besetzt sind, detalliert hinsichtlich des Inhalts verglichen. Dabei wurde jeweils nach der längsten gemeinsamen Teilfolge pro Feld gesucht und der jeweilige Anteil an der Gesamtlänge bestimmt, d. h. fehlende bzw. überschüssige Zeichen im Ausgabe-BC wurden "bestraft". Jedes der gruppierten Balkendiagramme zeigt pro Eintragstyp gruppiert nach Zitierstil einen detaillierten Feldervergleich.
+
+<p align="center">
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/inproceedings.png" width="800"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/proceedings.png" width="800"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/article.png" width="800"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/phdthesis.png" width="800"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/incollection.png" width="800"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/book.png" width="800"/>
+</p>
+
+
 
