@@ -79,7 +79,21 @@ Die umgeschriebenen Pybtex-Bibliotheken sowie die Trainings- und Testdaten erzeu
 
 ### Modell
 
-_(@Lars: Hier kannst du deine Überlegungen und Entscheidungen bzgl. des Modells einfügen)_
+Das Modell besteht im Wesentlichen aus einer fünf stufigen Pipeline:
+
+<p align="center">
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/Pipeline.png" width="400"/>
+</p>
+
+1. Ein Klassifizierer ermittelt den Typ der Literatur. Dabei wurde ein Fine-Tuning des Modells distilbert-base-uncased vorgenommen.
+2. Eine Named Entity Recognition (NER) wird durchgeführt, um die Autoren und Editoren zu ermitteln. 
+3. Mithilfe von RegEx werden bestimmte Felder wie year, volume, number, edition, pages, url und doi ermittelt
+4. Aus einer Kombination von NER und RegEx werden die Felder title, booktitle, series, journal, publisher, school, month und address ermittelt
+5. Im letzten Schritt wird eine standardisierte Ausgabe erzeugt, indem unter anderem ein Key generiert wird und stets alle möglichen Felder zum gegebenen Typen ausgegeben werden. Eine beispielhafte Standardisierte Ausgabe ist im Folgenden zu sehen:
+
+<p align="center">
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/Ausgabe.jpeg" width="400"/>
+</p>
 
 ### Benutzeroberfläche
 Die Benutzeroberfläche basiert auf dem Web-Framework [Flask](https://flask.palletsprojects.com/en/3.0.x/), welches speziell für Python entwickelt wurde. Es eignet sich insbesondere für kleinere Anwendungen und Prototypen. 
