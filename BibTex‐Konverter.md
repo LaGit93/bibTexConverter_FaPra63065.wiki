@@ -82,12 +82,12 @@ Die umgeschriebenen Pybtex-Bibliotheken sowie die Trainings- und Testdaten erzeu
 Das Modell besteht im Wesentlichen aus einer fünf stufigen Pipeline:
 
 <p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/Pipeline.png" width="400"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/Modell.png" width="400"/>
 </p>
 
-1. Ein Klassifizierer ermittelt den Typ der Literatur. Dabei wurde ein Fine-Tuning des Modells distilbert-base-uncased vorgenommen.
-2. Eine Named Entity Recognition (NER) wird durchgeführt, um die Autoren und Editoren zu ermitteln. 
-3. Mithilfe von RegEx werden bestimmte Felder wie year, volume, number, edition, pages, url und doi ermittelt
+1. Ein Klassifizierer ermittelt den Typ der Literatur. Dabei wurde ein Fine-Tuning des Modells distilbert-base-uncased vorgenommen, das mithilfe der Klasse AutoTokenizer aus der Bibliothek transformers geladen wurde.
+2. Eine Named Entity Recognition (NER) wird mit der Funktion Pipeline aus der Bibliothek transformers durchgeführt, um die Autoren und Editoren zu ermitteln.
+3. Mithilfe von RegEx werden die Felder year, volume, number, edition, pages, url und doi ermittelt
 4. Aus einer Kombination von NER und RegEx werden die Felder title, booktitle, series, journal, publisher, school, month und address ermittelt
 5. Im letzten Schritt wird eine standardisierte Ausgabe erzeugt, indem unter anderem ein Key generiert wird und stets alle möglichen Felder zum gegebenen Typen ausgegeben werden. Eine beispielhafte Standardisierte Ausgabe ist im Folgenden zu sehen:
 
