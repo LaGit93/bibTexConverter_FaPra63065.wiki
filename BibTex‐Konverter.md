@@ -92,7 +92,7 @@ Das Modell besteht im Wesentlichen aus einer fünf stufigen Pipeline:
 5. Im letzten Schritt wird eine standardisierte Ausgabe erzeugt, indem unter anderem ein Key generiert wird und stets alle möglichen Felder zum gegebenen Typen ausgegeben werden. Eine beispielhafte Standardisierte Ausgabe ist im Folgenden zu sehen:
 
 <p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/Ausgabe.jpeg" width="400"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/Ausgabe.jpg" width="400"/>
 </p>
 
 ### Benutzeroberfläche
