@@ -96,7 +96,8 @@ Das Modell besteht im Wesentlichen aus einer fünf stufigen Pipeline:
 </p>
 
 ### Benutzeroberfläche
-Die Benutzeroberfläche basiert auf dem Web-Framework [Flask](https://flask.palletsprojects.com/en/3.0.x/), welches speziell für Python entwickelt wurde. Es eignet sich insbesondere für kleinere Anwendungen und Prototypen. 
+Die Benutzeroberfläche basiert auf dem Web-Framework [Flask](https://flask.palletsprojects.com/en/3.0.x/), welches speziell für Python entwickelt wurde. Es eignet sich insbesondere für kleinere Anwendungen und Prototypen. Die Weboberfläche ermöglicht eine optische Texterkennung (OCR - optical character recognition), mit der Inhalte der Zwischenablage von einem Bildformat in Textformat umgewandelt werden können. Hierfür wurde das Paket [pytesseract](https://pypi.org/project/pytesseract/) verwendet.
+
 Für die Nutzung des BibTex-Konverters werden 4 Dateien benötigt:
 1. **main.py**: Schnittstelle zwischen Python und HTML; wird für die Nutzung einmalig gestartet
 2. **result.html**: HTML-Seite, die durch Interaktion mit verschiedenen Buttons neu gerendert wird
@@ -109,7 +110,13 @@ Nachdem das **main.py** ausgeführt wurde, muss in einem neuen Browserfenster di
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/WebApp.jpeg" width="400"/>
 </p>
 
-!!! OCR-Erkennung !!!
+Die Benuntzeroberfläche des BibTex-Konverters ist in drei Bereiche geteilt:
+
+1. Im oberen Fenster werden Referenzen in Textform über die Zwischenablage eingefügt. Darüberhinaus ist es möglich, Referenzen über einen Screenshot aus der Zwischenablage einzufügen. Dies ist insbesondere dann nützlich, wenn die Referenz nur als Bild oder einem pdf ohne Textauswahl vorliegt. Um verschiedenste Formate für die Eingabe zu berücksichtigen, wurde auf einen Datei-Upload innerhalb des Tools verzichtet. Die Dateien werden über die Standardapplikationen des Betriebssystems geöffnet, anschließend kann über eine Tastenkombination ein Screenshot der Referenz in die Zwischenablage kopiert werden. Um Sonderzeichen besser erkennen zu können, kann über das Dropdown-Menü eine Sprache ausgewählt, in der die zu erkennenden Sonderzeichen vorkommen (default ist Englisch). Durch den Button 'OCR Read' wird der Inhalt der Zwischenablage als Text im oberen Fenster dargestellt. Die Texterkennung ist weitestgehend zuverlässig, offensichtliche Fehler können nach dem Import noch händisch korrigiert werden. Werden mehrere Referenzen eingefügt, ist darauf zu achten, dass immer eine Leerzeile als Trennung zweier Referenzen vorhanden sein muss. Eventuelle Aufzählungszeichen, die nicht automatisch entfernt worden sind, müssen händisch gelöscht werden. 
+2. Der Button 'Convert' konvertiert den Inhalt des oberen Fensters in BC. Dabei werden automatisch der passenste Referrenztyp gewählt und die einzelnen Attribute ausgelesen. Aus dem Nachnamen des ersten Autors und dem Jahr der Veröffentlichung wird ein der BibTex-key erzeugt. Das Ergebnis der Konvertierung wird im unteren Fenster dargestellt. Sollten einige Felder nicht korrekt erkannt worden sein, ist es hier möglich, händische Änderungen durchzuführen. 
+3. Über den Button 'Download txt-file' wird der Inhalt des zweiten Textfeldes in eine txt-Datei geschrieben und in den Standard-Dowload-Ordner des Webbrowser heruntergeladen. Der default Dateiname ist 'BibTexConvert.txt' und kann über das Eingabefeld geändert werden (ohne Dateiendung). 
+
+Die Textdatei kann anschließend in ein Literaturverwaltungsprogramm ([Citavi](https://www.citavi.com/de), [Zotero](https://www.zotero.org/), [Jabref](https://www.jabref.org/), [Endnote](https://endnote.com/de/), etc. ) eingebunden werden. Alternativ kann der Inhalt der txt-Datei direkt in die bib-Datei eines Latex-Dokuments übertragen werden.
 
 
 
