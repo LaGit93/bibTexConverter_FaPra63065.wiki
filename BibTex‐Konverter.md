@@ -98,9 +98,9 @@ Das Modell besteht im Wesentlichen aus einer fünf stufigen Pipeline:
 ### Benutzeroberfläche
 Die Benutzeroberfläche basiert auf dem Web-Framework [Flask](https://flask.palletsprojects.com/en/3.0.x/), welches speziell für Python entwickelt wurde. Es eignet sich insbesondere für kleinere Anwendungen und Prototypen. Die Weboberfläche ermöglicht eine optische Texterkennung (OCR - optical character recognition), mit der Inhalte der Zwischenablage von einem Bildformat in Textformat umgewandelt werden können. Hierfür wurde das Paket [pytesseract](https://pypi.org/project/pytesseract/) verwendet.
 
-Für die Nutzung des BibTex-Konverters werden 4 Dateien benötigt:
+Für die Nutzung des BibTex-Konverters werden 4 Dateien/Ordner benötigt:
 1. **main.py**: Schnittstelle zwischen Python und HTML; wird für die Nutzung einmalig gestartet
-2. **result.html**: HTML-Seite, die durch Interaktion mit verschiedenen Buttons neu gerendert wird
+2. **templates**: in diesem Unterordner befindet sich die Datei **result.html**, die durch Interaktion mit verschiedenen Buttons neu gerendert wird und damit die Ein- und Ausgaben des Bibtex-Konverters realisiert
 3. **ocr_clipboard.py**: beinhaltet Funktionen, die für die Texterkennung innerhalb eines Screenshots benötigt werden
 4. **BibTexMagic.py**: beinhaltet Funktionen, die für die Umwandlung in BC benötigt werden
 
