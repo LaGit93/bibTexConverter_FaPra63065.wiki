@@ -85,8 +85,8 @@ Das Modell besteht im Wesentlichen aus einer fünf stufigen Pipeline:
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/Modell.png" width="400"/>
 </p>
 
-1. Ein Klassifizierer ermittelt den Typ der Literatur. Dabei wurde ein Fine-Tuning des Modells distilbert-base-uncased vorgenommen, das mithilfe der Klasse AutoTokenizer aus der Bibliothek transformers geladen wurde.
-2. Eine Named Entity Recognition (NER) wird mit der Funktion Pipeline aus der Bibliothek transformers durchgeführt, um die Autoren und Editoren zu ermitteln.
+1. Ein Klassifizierer ermittelt den Typ der Literatur. Dabei wurde ein Fine-Tuning des Modells [distilbert-base-uncased](https://huggingface.co/distilbert/distilbert-base-uncased) vorgenommen, das mithilfe der Klasse [AutoTokenizer](https://huggingface.co/docs/transformers/model_doc/auto) aus der Bibliothek [transformers](https://huggingface.co/docs/transformers/index) geladen wurde.
+2. Eine Named Entity Recognition (NER) wird mit der Funktion [Pipeline](https://huggingface.co/docs/transformers/main_classes/pipelines) aus der Bibliothek [transformers](https://huggingface.co/docs/transformers/index) durchgeführt, um die Autoren und Editoren zu ermitteln.
 3. Mithilfe von RegEx werden die Felder year, volume, number, edition, pages, url und doi ermittelt
 4. Aus einer Kombination von NER und RegEx werden die Felder title, booktitle, series, journal, publisher, school, month und address ermittelt
 5. Im letzten Schritt wird eine standardisierte Ausgabe erzeugt, indem unter anderem ein Key generiert wird und stets alle möglichen Felder zum gegebenen Typen ausgegeben werden. Eine beispielhafte Standardisierte Ausgabe ist im Folgenden zu sehen:
