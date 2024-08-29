@@ -160,7 +160,7 @@ Hurtic, M. 2012 (December). "A distributed execution engine supporting data-depe
 
 Im Eingabe-BC war das Feld "url" nicht besetzt. Der Parser schneidet die URL erfreulicherweise aus der Notiz korrekt aus und platziert diese im Feld "url":
 
-url={https://techcrunch.com/massa/id/nisl/venenatis/lacinia.aspx}
+url={ht<span>tp://</span>techcrunch.com/massa/id/nisl/venenatis/lacinia.aspx}
 
 Schließlich wurden die Inhalte der Felder, die sowohl im Eingabe- als auch Ausgabe-BC besetzt sind, detalliert hinsichtlich des Inhalts verglichen. Dabei wurde jeweils nach der längsten gemeinsamen Teilfolge pro Feld gesucht und der jeweilige Anteil an der Gesamtlänge bestimmt, d. h. fehlende bzw. überschüssige Zeichen im Ausgabe-BC wurden "bestraft". Jedes der gruppierten Balkendiagramme zeigt pro Eintragstyp gruppiert nach Zitierstil einen detaillierten Feldervergleich.
 
