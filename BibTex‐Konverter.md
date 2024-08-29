@@ -156,7 +156,7 @@ Häufige fehlende, d. h. nicht gefundene Attribute sind "pages", "month", "year"
 
 Positiv hervorzuheben ist, dass gelegentlich Attribute besetzt werden, die im Eingabe-BC nicht berücksichtigt waren. Beispielsweise hat das folgende Beispiel eine Notiz am Ende des Strings, die eine URL enthält:
 
-Hurtic, M. 2012 (December). "A distributed execution engine supporting data-dependent control flow". Ph.D. thesis, University of Cambridge. Available at https://techcrunch.com/massa/id/nisl/venenatis/lacinia.aspx.
+Hurtic, M. 2012 (December). "A distributed execution engine supporting data-dependent control flow". Ph.D. thesis, University of Cambridge. Available at ht<span>tp://</span>techcrunch.com/massa/id/nisl/venenatis/lacinia.aspx.
 
 Im Eingabe-BC war das Feld "url" nicht besetzt. Der Parser schneidet die URL erfreulicherweise aus der Notiz korrekt aus und platziert diese im Feld "url":
 
