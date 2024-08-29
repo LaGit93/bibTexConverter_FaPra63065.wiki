@@ -79,17 +79,17 @@ Die umgeschriebenen Pybtex-Bibliotheken sowie die Trainings- und Testdaten erzeu
 
 ### Modell
 
-Das Modell besteht im Wesentlichen aus einer fünf stufigen Pipeline:
+Das Modell besteht im Wesentlichen aus einer fünfstufigen Pipeline:
 
 <p align="center">
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/Modell.png" width="400"/>
 </p>
 
-1. Ein Klassifizierer ermittelt den Typ der Literatur. Dabei wurde ein Fine-Tuning des Modells [distilbert-base-uncased](https://huggingface.co/distilbert/distilbert-base-uncased) vorgenommen, das mithilfe der Klasse [AutoTokenizer](https://huggingface.co/docs/transformers/model_doc/auto) aus der Bibliothek [transformers](https://huggingface.co/docs/transformers/index) geladen wurde.
+1. Ein Klassifizierer ermittelt den Typ des Literaturverzeichniseintrags. Dabei wurde ein Fine-Tuning des Modells [distilbert-base-uncased](https://huggingface.co/distilbert/distilbert-base-uncased) vorgenommen, das mithilfe der Klasse [AutoTokenizer](https://huggingface.co/docs/transformers/model_doc/auto) aus der Bibliothek [transformers](https://huggingface.co/docs/transformers/index) geladen wurde.
 2. Eine Named Entity Recognition (NER) wird mit der Funktion [Pipeline](https://huggingface.co/docs/transformers/main_classes/pipelines) aus der Bibliothek [transformers](https://huggingface.co/docs/transformers/index) durchgeführt, um die Autoren und Editoren zu ermitteln.
-3. Mithilfe von RegEx werden die Felder year, volume, number, edition, pages, url und doi ermittelt
-4. Aus einer Kombination von NER und RegEx werden die Felder title, booktitle, series, journal, publisher, school, month und address ermittelt
-5. Im letzten Schritt wird eine standardisierte Ausgabe erzeugt, indem unter anderem ein Key generiert wird und stets alle möglichen Felder zum gegebenen Typen ausgegeben werden. Eine beispielhafte Standardisierte Ausgabe ist im Folgenden zu sehen:
+3. Mithilfe von RegEx werden die Felder year, volume, number, edition, pages, url und doi ermittelt.
+4. Aus einer Kombination von NER und RegEx werden die Felder title, booktitle, series, journal, publisher, school, month und address ermittelt.
+5. Im letzten Schritt wird eine standardisierte Ausgabe erzeugt, indem unter anderem ein Key generiert wird und stets alle möglichen Felder zum klassifizierten Literaturtyp ausgegeben werden. Eine beispielhafte standardisierte Ausgabe ist im Folgenden zu sehen:
 
 <p align="center">
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/Ausgabe.jpg" width="400"/>
@@ -110,13 +110,13 @@ Nachdem das **main.py** ausgeführt wurde, muss in einem neuen Browserfenster di
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Dokumente/WebApp.jpeg" width="400"/>
 </p>
 
-Die Benuntzeroberfläche des BibTex-Konverters ist in drei Bereiche geteilt:
+Die Benutzeroberfläche des BibTex-Konverters ist in drei Bereiche geteilt:
 
-1. Im oberen Fenster werden Referenzen in Textform über die Zwischenablage eingefügt. Darüberhinaus ist es möglich, Referenzen über einen Screenshot aus der Zwischenablage einzufügen. Dies ist insbesondere dann nützlich, wenn die Referenz nur als Bild oder einem pdf ohne Textauswahl vorliegt. Um verschiedenste Formate für die Eingabe zu berücksichtigen, wurde auf einen Datei-Upload innerhalb des Tools verzichtet. Die Dateien werden über die Standardapplikationen des Betriebssystems geöffnet, anschließend kann über eine Tastenkombination ein Screenshot der Referenz in die Zwischenablage kopiert werden. Um Sonderzeichen besser erkennen zu können, kann über das Dropdown-Menü eine Sprache ausgewählt, in der die zu erkennenden Sonderzeichen vorkommen (default ist Englisch). Durch den Button 'OCR Read' wird der Inhalt der Zwischenablage als Text im oberen Fenster dargestellt. Die Texterkennung ist weitestgehend zuverlässig, offensichtliche Fehler können nach dem Import noch händisch korrigiert werden. Werden mehrere Referenzen eingefügt, ist darauf zu achten, dass immer eine Leerzeile als Trennung zweier Referenzen vorhanden sein muss. Eventuelle Aufzählungszeichen, die nicht automatisch entfernt worden sind, müssen händisch gelöscht werden. 
-2. Der Button 'Convert' konvertiert den Inhalt des oberen Fensters in BC. Dabei werden automatisch der passenste Referrenztyp gewählt und die einzelnen Attribute ausgelesen. Aus dem Nachnamen des ersten Autors und dem Jahr der Veröffentlichung wird ein der BibTex-key erzeugt. Das Ergebnis der Konvertierung wird im unteren Fenster dargestellt. Sollten einige Felder nicht korrekt erkannt worden sein, ist es hier möglich, händische Änderungen durchzuführen. 
-3. Über den Button 'Download txt-file' wird der Inhalt des zweiten Textfeldes in eine txt-Datei geschrieben und in den Standard-Dowload-Ordner des Webbrowser heruntergeladen. Der default Dateiname ist 'BibTexConvert.txt' und kann über das Eingabefeld geändert werden (ohne Dateiendung). 
+1. Im oberen Fenster werden Referenzen in Textform über die Zwischenablage eingefügt. Darüberhinaus ist es möglich, Referenzen über einen Screenshot aus der Zwischenablage einzufügen. Dies ist insbesondere dann nützlich, wenn die Referenz nur als Bild oder in einem pdf ohne Textauswahl vorliegt. Um verschiedenste Formate für die Eingabe zu berücksichtigen, wurde auf einen Datei-Upload innerhalb des Tools verzichtet. Die Dateien werden über die Standardapplikationen des Betriebssystems geöffnet, anschließend kann über eine Tastenkombination ein Screenshot der Referenz in die Zwischenablage kopiert werden. Um Sonderzeichen besser erkennen zu können, kann über das Dropdown-Menü eine Sprache ausgewählt, in der die zu erkennenden Sonderzeichen vorkommen (default ist Englisch). Durch den Button 'OCR Read' wird der Inhalt der Zwischenablage als Text im oberen Fenster dargestellt. Die Texterkennung ist weitestgehend zuverlässig, offensichtliche Fehler können nach dem Import noch händisch korrigiert werden. Werden mehrere Referenzen eingefügt, ist darauf zu achten, dass immer eine Leerzeile als Trennung zweier Referenzen vorhanden sein muss. Eventuelle Aufzählungszeichen, die nicht automatisch entfernt worden sind, müssen händisch gelöscht werden. 
+2. Der Button 'Convert' konvertiert den Inhalt des oberen Fensters in BC. Dabei werden automatisch der passendste Referenztyp gewählt und die einzelnen Attribute ausgelesen. Aus dem Nachnamen des ersten Autors und dem Jahr der Veröffentlichung wird der BibTex-Key erzeugt. Das Ergebnis der Konvertierung wird im unteren Fenster dargestellt. Sollten einige Felder nicht korrekt erkannt worden sein, ist es hier möglich, händische Änderungen durchzuführen. 
+3. Über den Button 'Download txt-file' wird der Inhalt des zweiten Textfeldes in eine txt-Datei geschrieben und in den Standard-Download-Ordner des Webbrowser heruntergeladen. Der default Dateiname ist 'BibTexConvert.txt' und kann über das Eingabefeld geändert werden (ohne Dateiendung). 
 
-Die Textdatei kann anschließend in ein Literaturverwaltungsprogramm ([Citavi](https://www.citavi.com/de), [Zotero](https://www.zotero.org/), [Jabref](https://www.jabref.org/), [Endnote](https://endnote.com/de/), etc. ) eingebunden werden. Alternativ kann der Inhalt der txt-Datei direkt in die bib-Datei eines Latex-Dokuments übertragen werden.
+Die Textdatei kann anschließend in ein Literaturverwaltungsprogramm ([Citavi](https://www.citavi.com/de), [Zotero](https://www.zotero.org/), [Jabref](https://www.jabref.org/), [Endnote](https://endnote.com/de/), etc.) eingebunden werden. Alternativ kann der Inhalt der txt-Datei direkt in die bib-Datei eines Latex-Dokuments übertragen werden.
 
 
 
