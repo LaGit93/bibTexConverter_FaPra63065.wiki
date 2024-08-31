@@ -132,7 +132,7 @@ Die Laufzeiten pro Beispiel in Abhängigkeit vom Eintragstyp und Zitierstil sind
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten.png" width="600"/>
 </p>
 
-Das Modell benötigt bei den vorliegenden Systemvoraussetzungen also etwa 7 Sekunden pro Beispiel. Auffallend ist, dass die Lauftzeit beim Eintragstyp "inproceedings" signifikant länger ist. Insgesamt ist die relativ lange Laufzeit auf die Verwendung von mehreren binären Klassifikatoren zurückzuführen (pro Eintragstyp einer), die als Ensemble eine Gesamtentscheidung treffen. Die Anwendung eines einzigen multinomialen Klassifikators könnte die Laufzeit (deutlich) reduzieren.
+Das Modell benötigt bei den vorliegenden Systemvoraussetzungen also etwa 7 Sekunden pro Beispiel. Auffallend ist, dass die Lauftzeit beim Eintragstyp "inproceedings" signifikant länger ist. Insgesamt ist die relativ lange Laufzeit auf die Verwendung von mehreren binären Klassifikatoren zurückzuführen (pro Eintragstyp einer), die als Ensemble eine Gesamtentscheidung treffen. Zur Optimierung der Laufzeit wurde im Nachgang ein einziger multinomialer Klassifikator trainiert. Mehrere Tests mit Einzeldurchläufen ergaben, dass sich damit die Laufzeit um etwa 30% reduzieren ließ.
 
 Alle folgenden Analyseergebnisse wurden mithilfe des Notebooks **Evaluation.ipynb** gewonnen. Die nächste Heatmap zeigt die Genauigkeit des Klassifikatorensembles. Der Wert im Zentrum der Zelle gibt den Prozentsatz der korrekt klassifzierten Beispiele an, wohingegen der geklammerte Werte unterhalb des Prozentsatzes die Summe der Anzahl der im Vergleich zum Eingabe-BC fehlenden Attribute und der Anzahl der im Ausgabe-BC zusätzlich gesetzten Attribute wiedergibt.
 
@@ -152,7 +152,7 @@ Die folgende Grafik zeigt, wie oft (absolut) die jeweiligen Attribute bei allen 
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/fehlendeAttribute.PNG" width="800"/>
 </p>
 
-Häufige fehlende, d. h. nicht gefundene Attribute sind "pages", "month", "year", "editor", "publisher", "school". Viele dieser Fälle sind auf eine falsche Klassifikation zurückzuführen, d. h. würde der Klassifikator optimiert, so würden sich wahrscheinlich auch die Anzahlen der fehlenden Attribute reduzieren. Gerade beim Attribut "pages" müsste eine wichtige Anpassung gemacht werden, da die Seitenzahlen im Testdatenformat mit doppeltem Bindestrich angegeben waren (z. B. "47--72"), wohingegen der Parser nur einfache Bindestriche erkannte (also "47-72").
+Häufige fehlende, d. h. nicht gefundene Attribute sind "pages", "month", "year", "editor", "publisher", "school". Viele dieser Fälle sind auf eine falsche Klassifikation zurückzuführen, d. h. würde der Klassifikator optimiert, so würden sich wahrscheinlich auch die Anzahlen der fehlenden Attribute reduzieren. Gerade das Attribut "pages" müsste besser erkannt werden.
 
 Positiv hervorzuheben ist, dass gelegentlich Attribute besetzt werden, die im Eingabe-BC nicht berücksichtigt waren. Beispielsweise hat das folgende Beispiel eine Notiz am Ende des Strings, die eine URL enthält:
 
