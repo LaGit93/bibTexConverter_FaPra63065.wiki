@@ -197,8 +197,8 @@ Zu den einzelnen Eintragstypen kann folgendes bemerkt werden:
 inproceedings: 
 
 - bei apa/harvard enthält „title“ häufig „year“ und „month“
-- „title“ fehlgeleitet zu „booktitle“
-- „total“ gering wegen relativ vieler fehlender Felder
+- „volume“ enthält gelegentlich "year"
+- „total“ gering wegen relativ vieler fehlender/fehlgeleiteter Felder
 
 proceedings:
 
