@@ -137,23 +137,23 @@ Die folgenden Heatmaps führen die Laufzeiten pro Beispiel in Abhängigkeit vom 
 
 Unter Verwendung mehrerer binärer Klassifikatoren benötigt das Modell bei den vorliegenden Systemvoraussetzungen also etwa 7 Sekunden pro Beispiel. Auffallend ist, dass die Lauftzeit beim Eintragstyp "inproceedings" signifikant länger ist. Die Verwendung eines multinomialen Klassifikators reduziert die jeweiligen Laufzeiten um etwa 20%.
 
-Alle folgenden Analyseergebnisse wurden mithilfe des Notebooks **Evaluation.ipynb** bzw. **Evaluation_V2.ipynb** gewonnen. Die nächsten beiden Heatmaps vergleichen die Genauigkeiten der oben genannten Klassifikatorvarianten. Der Wert im Zentrum der Zelle gibt den Prozentsatz der korrekt klassifzierten Beispiele an, wohingegen der geklammerte Werte unterhalb des Prozentsatzes die Summe der Anzahl der im Vergleich zum Eingabe-BC fehlenden Attribute und der Anzahl der im Ausgabe-BC zusätzlich gesetzten Attribute wiedergibt. Die Werte in der linken Heatmap beziehen sich wiederum auf das Ensemble der binären Klassifikatoren, die in der rechten Heatmap auf den multinomialen Klassifikator.
+Alle folgenden Analyseergebnisse wurden mithilfe des Notebooks **Evaluation.ipynb** bzw. **Evaluation_V2.ipynb** gewonnen. Die nächsten beiden Heatmaps vergleichen die Genauigkeiten der oben genannten Klassifikatorvarianten. Der Wert im Zentrum der Zelle gibt den Prozentsatz der korrekt klassifzierten Beispiele an, wohingegen der geklammerte Wert unterhalb des Prozentsatzes die Summe der Anzahl der im Vergleich zum Eingabe-BC fehlenden Attribute und der Anzahl der im Ausgabe-BC zusätzlich gesetzten Attribute wiedergibt. Die Werte in der linken Heatmap beziehen sich wiederum auf das Ensemble der binären Klassifikatoren, die in der rechten Heatmap auf den multinomialen Klassifikator.
 
 <p align="center">
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_klassifikator.png" width="400"/>
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_klassifikator_V2.png" width="400"/>
 </p>
 
+Die anschließenden Auswertungen beziehen sich allesamt auf den Parser, der den multinomialen Klassifikator verwendet.
+
 Als häufige Fehlklassifikationen wurden festgestellt:
-- "phdthesis" statt "proceedings" (in diesem Fall fehlen dann meist die Attribute "editor" und "publisher", "publisher" dann in "school" abgelegt)
-- "inproceedings" statt "proceedings" 
-- "phdthesis" statt "incollection"
+- "book" bzw. "inproceedings" statt "proceedings" (in diesem Fall fehlen dann meist das Attribut "editor")
+- "inpcollection" statt "inproceedings" 
 - "incollection" statt "phdthesis" ("school" ist dann in "publisher")
-- "phdthesis" statt "article"
 
 Die folgende Grafik zeigt, wie oft (absolut) die jeweiligen Attribute bei allen Kombinationen von Style und Eintragstyp nicht erkannt wurden.
 <p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/fehlendeAttribute.PNG" width="800"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/tabelle_attribute_V2.PNG" width="800"/>
 </p>
 
 Häufige fehlende, d. h. nicht gefundene Attribute sind "pages", "month", "year", "editor", "publisher", "school". Viele dieser Fälle sind auf eine falsche Klassifikation zurückzuführen, d. h. würde der Klassifikator optimiert, so würden sich wahrscheinlich auch die Anzahlen der fehlenden Attribute reduzieren. Gerade das Attribut "pages" müsste besser erkannt werden.
