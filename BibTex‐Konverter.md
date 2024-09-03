@@ -131,8 +131,7 @@ In der ersten Version wurden mehrere binäre Klassifikatoren (pro Eintragstyp ei
 Die Laufzeiten pro Beispiel in Abhängigkeit vom Eintragstyp und Zitierstil sind in der folgenden Heatmaps aufgeführt:
 <p align="center">
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten.png" width="400"/>
-</p>
-<p align="center">
+</p><p align="center">
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten.png" width="400"/>
 </p>
 
