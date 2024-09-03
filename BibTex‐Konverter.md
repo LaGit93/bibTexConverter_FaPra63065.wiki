@@ -156,7 +156,7 @@ Die folgende Grafik zeigt, wie oft (absolut) die jeweiligen Attribute bei allen 
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/tabelle_attribute_V2.png" width="800"/>
 </p>
 
-Häufige fehlende, d. h. nicht gefundene Attribute sind "pages", "month", "year", "editor", "publisher", "school". Viele dieser Fälle sind auf eine falsche Klassifikation zurückzuführen, d. h. würde der Klassifikator optimiert, so würden sich wahrscheinlich auch die Anzahlen der fehlenden Attribute reduzieren. Gerade das Attribut "pages" müsste besser erkannt werden.
+Häufige fehlende, d. h. nicht gefundene Attribute sind "month", "year", "editor", "publisher", "school". Viele dieser Fälle sind auf eine falsche Klassifikation zurückzuführen, d. h. würde der Klassifikator optimiert, so würden sich wahrscheinlich auch die Anzahlen der fehlenden Attribute reduzieren.
 
 Positiv hervorzuheben ist, dass gelegentlich Attribute besetzt werden, die im Eingabe-BC nicht berücksichtigt waren. Beispielsweise hat das folgende Beispiel eine Notiz am Ende des Strings, die eine URL enthält:
 
@@ -169,27 +169,27 @@ url={ht<span>tp://</span>techcrunch.com/massa/id/nisl/venenatis/lacinia.aspx}
 Schließlich wurden die Inhalte der Felder, die sowohl im Eingabe- als auch Ausgabe-BC besetzt sind, detalliert hinsichtlich des Inhalts verglichen. Dabei wurde jeweils nach der längsten gemeinsamen Teilfolge pro Feld gesucht und der jeweilige Anteil an der Gesamtlänge bestimmt, d. h. fehlende bzw. überschüssige Zeichen im Ausgabe-BC wurden "bestraft". Jedes der gruppierten Balkendiagramme zeigt pro Eintragstyp gruppiert nach Zitierstil einen detaillierten Feldervergleich.
 
 <p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/inproceedings.png" width="800"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/inproceedings_V2.png" width="800"/>
 </p>
 
 <p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/proceedings.png" width="800"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/proceedings_V2.png" width="800"/>
 </p>
 
 <p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/article.png" width="800"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/article_V2.png" width="800"/>
 </p>
 
 <p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/phdthesis.png" width="800"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/phdthesis_V2.png" width="800"/>
 </p>
 
 <p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/incollection.png" width="800"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/incollection_V2.png" width="800"/>
 </p>
 
 <p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/book.png" width="800"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/book_V2.png" width="800"/>
 </p>
 
 Zu den einzelnen Eintragstypen kann folgendes bemerkt werden:
