@@ -127,11 +127,12 @@ Für die Evaluation des Modells wurde dieses auf eine Auswahl der erzeugten Test
 </p>
 
 Für jede Kombination der 6 ausgewählten Eintragstypen und der 6 ausgewählten Zitierstile wurde das Modell 100 mal erprobt. Die insgesamt 3600 Beispiele wurden mithilfe des Notebooks **Evaluation_Parser.ipynb** geparst (Systemvoraussetzungen des Computers: Intel(R) Core(TM) i7-8705G CPU @ 3.10GHz (4 Cores), 16 GB RAM, Win 10 (64 bit)).
-In der ersten Version wurden mehrere binäre Klassifikatoren (pro Eintragstyp einer) verwendet, die als Ensemble eine Gesamtentscheidung trafen. Dies führte bei den vorliegenden Systemvoraussetzungen zu den unten links abgebildeten Laufzeiten. Durch die Verwendung eines einzigen multinomialen Klassifikators wurden die Laufzeiten rechts erreicht.
-Die Laufzeiten pro Beispiel in Abhängigkeit vom Eintragstyp und Zitierstil sind in der folgenden Heatmaps aufgeführt:
+
+In der ersten Version wurden mehrere binäre Klassifikatoren (pro Eintragstyp einer) verwendet, die als Ensemble eine Gesamtentscheidung trafen. Dies führte bei den vorliegenden Systemvoraussetzungen zu den Laufzeiten in der linken der im Folgenden abgebildeten Heatmaps. Durch die Verwendung eines einzigen multinomialen Klassifikators wurden die Laufzeiten in der rechten Heatmap erreicht.
+Die folgenden Heatmaps führen die Laufzeiten pro Beispiel in Abhängigkeit vom Eintragstyp und Zitierstil auf:
 <p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten.png" width="400"/>
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten_V2.png" width="400"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten.png" width="450"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten_V2.png" width="450"/>
 </p>
 
 Das Modell benötigt bei den vorliegenden Systemvoraussetzungen also etwa 7 Sekunden pro Beispiel. Auffallend ist, dass die Lauftzeit beim Eintragstyp "inproceedings" signifikant länger ist. Insgesamt ist die relativ lange Laufzeit auf die Verwendung von mehreren binären Klassifikatoren zurückzuführen (pro Eintragstyp einer), die als Ensemble eine Gesamtentscheidung treffen. Zur Optimierung der Laufzeit wurde im Nachgang ein einziger multinomialer Klassifikator trainiert. Mehrere Tests mit Einzeldurchläufen ergaben, dass sich damit die Laufzeit um etwa 30% reduzieren ließ.
