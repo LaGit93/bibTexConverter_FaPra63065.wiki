@@ -131,8 +131,7 @@ In der ersten Version wurden mehrere binäre Klassifikatoren (pro Eintragstyp ei
 Die Laufzeiten pro Beispiel in Abhängigkeit vom Eintragstyp und Zitierstil sind in der folgenden Heatmaps aufgeführt:
 <p align="center">
 <img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten.png" width="400"/>
-</p><p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten.png" width="400"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten_V2.png" width="400"/>
 </p>
 
 Das Modell benötigt bei den vorliegenden Systemvoraussetzungen also etwa 7 Sekunden pro Beispiel. Auffallend ist, dass die Lauftzeit beim Eintragstyp "inproceedings" signifikant länger ist. Insgesamt ist die relativ lange Laufzeit auf die Verwendung von mehreren binären Klassifikatoren zurückzuführen (pro Eintragstyp einer), die als Ensemble eine Gesamtentscheidung treffen. Zur Optimierung der Laufzeit wurde im Nachgang ein einziger multinomialer Klassifikator trainiert. Mehrere Tests mit Einzeldurchläufen ergaben, dass sich damit die Laufzeit um etwa 30% reduzieren ließ.
