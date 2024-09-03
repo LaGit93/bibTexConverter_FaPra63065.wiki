@@ -131,16 +131,17 @@ Für jede Kombination der 6 ausgewählten Eintragstypen und der 6 ausgewählten 
 In der ersten Version wurden mehrere binäre Klassifikatoren (pro Eintragstyp einer) verwendet, die als Ensemble eine Gesamtentscheidung trafen. Dies führte bei den vorliegenden Systemvoraussetzungen zu den Laufzeiten in der linken der im Folgenden abgebildeten Heatmaps. Durch die Verwendung eines einzigen multinomialen Klassifikators wurden die Laufzeiten in der rechten Heatmap erreicht.
 Die folgenden Heatmaps führen die Laufzeiten pro Beispiel in Abhängigkeit vom Eintragstyp und Zitierstil auf:
 <p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten.png" width="450"/>
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten_V2.png" width="450"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten.png" width="400"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_laufzeiten_V2.png" width="400"/>
 </p>
 
-Das Modell benötigt bei den vorliegenden Systemvoraussetzungen also etwa 7 Sekunden pro Beispiel. Auffallend ist, dass die Lauftzeit beim Eintragstyp "inproceedings" signifikant länger ist. Insgesamt ist die relativ lange Laufzeit auf die Verwendung von mehreren binären Klassifikatoren zurückzuführen (pro Eintragstyp einer), die als Ensemble eine Gesamtentscheidung treffen. Zur Optimierung der Laufzeit wurde im Nachgang ein einziger multinomialer Klassifikator trainiert. Mehrere Tests mit Einzeldurchläufen ergaben, dass sich damit die Laufzeit um etwa 30% reduzieren ließ.
+Unter Verwendung mehrerer binärer Klassifikatoren benötigt das Modell bei den vorliegenden Systemvoraussetzungen also etwa 7 Sekunden pro Beispiel. Auffallend ist, dass die Lauftzeit beim Eintragstyp "inproceedings" signifikant länger ist. Die Verwendung eines multinomialen Klassifikators reduziert die jeweiligen Laufzeiten um etwa 20%.
 
-Alle folgenden Analyseergebnisse wurden mithilfe des Notebooks **Evaluation.ipynb** gewonnen. Die nächste Heatmap zeigt die Genauigkeit des Klassifikatorensembles. Der Wert im Zentrum der Zelle gibt den Prozentsatz der korrekt klassifzierten Beispiele an, wohingegen der geklammerte Werte unterhalb des Prozentsatzes die Summe der Anzahl der im Vergleich zum Eingabe-BC fehlenden Attribute und der Anzahl der im Ausgabe-BC zusätzlich gesetzten Attribute wiedergibt.
+Alle folgenden Analyseergebnisse wurden mithilfe des Notebooks **Evaluation.ipynb** bzw. **Evaluation_V2.ipynb** gewonnen. Die nächsten beiden Heatmaps vergleichen die Genauigkeiten der oben genannten Klassifikatorvarianten. Der Wert im Zentrum der Zelle gibt den Prozentsatz der korrekt klassifzierten Beispiele an, wohingegen der geklammerte Werte unterhalb des Prozentsatzes die Summe der Anzahl der im Vergleich zum Eingabe-BC fehlenden Attribute und der Anzahl der im Ausgabe-BC zusätzlich gesetzten Attribute wiedergibt. Die Werte in der linken Heatmap beziehen sich wiederum auf das Ensemble der binären Klassifikatoren, die in der rechten Heatmap auf den multinomialen Klassifikator.
 
 <p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_klassifikator.png" width="600"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_klassifikator.png" width="400"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/heatmap_klassifikator_V2.png" width="400"/>
 </p>
 
 Als häufige Fehlklassifikationen wurden festgestellt:
