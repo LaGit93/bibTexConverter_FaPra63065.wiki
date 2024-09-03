@@ -153,7 +153,7 @@ Als häufige Fehlklassifikationen wurden festgestellt:
 
 Die folgende Grafik zeigt, wie oft (absolut) die jeweiligen Attribute bei allen Kombinationen von Style und Eintragstyp nicht erkannt wurden.
 <p align="center">
-<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/tabelle_attribute_V2.PNG" width="800"/>
+<img src="https://github.com/LaGit93/bibTexConverter_FaPra63065/blob/main/Testdaten/tabelle_attribute_V2.png" width="800"/>
 </p>
 
 Häufige fehlende, d. h. nicht gefundene Attribute sind "pages", "month", "year", "editor", "publisher", "school". Viele dieser Fälle sind auf eine falsche Klassifikation zurückzuführen, d. h. würde der Klassifikator optimiert, so würden sich wahrscheinlich auch die Anzahlen der fehlenden Attribute reduzieren. Gerade das Attribut "pages" müsste besser erkannt werden.
