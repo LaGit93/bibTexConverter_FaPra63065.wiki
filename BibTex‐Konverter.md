@@ -148,7 +148,7 @@ Die anschließenden Auswertungen beziehen sich allesamt auf den Parser, der den 
 
 Als häufige Fehlklassifikationen wurden festgestellt:
 - "book" bzw. "inproceedings" statt "proceedings" (in diesem Fall fehlen dann meist das Attribut "editor")
-- "inpcollection" statt "inproceedings" 
+- "incollection" statt "inproceedings" 
 - "incollection" statt "phdthesis" ("school" ist dann in "publisher")
 
 Die folgende Grafik zeigt, wie oft (absolut) die jeweiligen Attribute bei allen Kombinationen von Style und Eintragstyp nicht erkannt wurden.
